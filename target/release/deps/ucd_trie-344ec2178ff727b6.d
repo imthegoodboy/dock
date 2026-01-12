@@ -1,0 +1,8 @@
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/release/deps/ucd_trie-344ec2178ff727b6.d: /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/lib.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/owned.rs
+
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/release/deps/libucd_trie-344ec2178ff727b6.rlib: /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/lib.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/owned.rs
+
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/release/deps/libucd_trie-344ec2178ff727b6.rmeta: /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/lib.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/owned.rs
+
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/lib.rs:
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ucd-trie-0.1.7/src/owned.rs:

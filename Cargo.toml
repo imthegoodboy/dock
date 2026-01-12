@@ -1,0 +1,50 @@
+[package]
+name = "gm"
+version = "0.1.0"
+authors = ["Snapmessage Team"]
+edition = "2021"
+
+[features]
+test = []
+
+[dependencies]
+async-graphql.workspace = true
+futures.workspace = true
+linera-sdk.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+log.workspace = true
+rand.workspace = true
+getrandom.workspace = true
+tokio = { version = "1.36.0", default-features = false, features = ["rt", "sync"] }
+
+[workspace]
+members = [
+    ".",
+    "onchainchess",
+]
+
+[workspace.dependencies]
+async-graphql = "7.0"
+futures = "0.3"
+linera-sdk = "0.15"
+linera-views = "0.15"
+linera-views-derive = "0.15"
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+rand = "0.8.5"
+getrandom = { version = "0.2.12", features = ["js"] }
+
+
+[target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
+linera-sdk = { workspace = true, features = ["test", "wasmer"] }
+tokio = { version = "1.36.0", default-features = false, features = ["rt", "sync"] }
+
+[[bin]]
+name = "gm_contract"
+path = "src/contract.rs"
+
+[[bin]]
+name = "gm_service"
+path = "src/service.rs"

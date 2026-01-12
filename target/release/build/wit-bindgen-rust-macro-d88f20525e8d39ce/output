@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-env=DEBUG_OUTPUT_DIR=/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/release/build/wit-bindgen-rust-macro-d88f20525e8d39ce/out

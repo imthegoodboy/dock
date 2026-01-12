@@ -1,0 +1,2 @@
+Connection<Cursor, Node, ConnectionFields, EdgeFields, Name, EdgeName, DisableNodesField>
+linera_sdk::views::linera_views::reentrant_collection_view::ReadGuardedView<T>

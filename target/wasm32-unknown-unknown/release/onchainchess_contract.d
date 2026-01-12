@@ -1,0 +1,1 @@
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/onchainchess_contract.wasm: /mnt/c/Users/BMSIT/Downloads/d-main/d-main/onchainchess/src/contract.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/onchainchess/src/lib.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/onchainchess/src/state.rs

@@ -1,0 +1,14 @@
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/deps/serde-bfa470f0319d9efe.d: /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/build/serde-bf14399d24246784/out/private.rs
+
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/deps/libserde-bfa470f0319d9efe.rlib: /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/build/serde-bf14399d24246784/out/private.rs
+
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/deps/libserde-bfa470f0319d9efe.rmeta: /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/build/serde-bf14399d24246784/out/private.rs
+
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/nikku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/build/serde-bf14399d24246784/out/private.rs:
+
+# env-dep:OUT_DIR=/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/build/serde-bf14399d24246784/out

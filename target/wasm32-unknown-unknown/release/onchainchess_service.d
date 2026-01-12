@@ -1,0 +1,1 @@
+/mnt/c/Users/BMSIT/Downloads/d-main/d-main/target/wasm32-unknown-unknown/release/onchainchess_service.wasm: /mnt/c/Users/BMSIT/Downloads/d-main/d-main/onchainchess/src/lib.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/onchainchess/src/service.rs /mnt/c/Users/BMSIT/Downloads/d-main/d-main/onchainchess/src/state.rs
